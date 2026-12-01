@@ -14,13 +14,13 @@ Proyecto de práctica DAW: formularios de registro e inicio de sesión con HTML,
 - `MEMORIA.md`: memoria de entrega para completar.
 
 ## Configuración Firebase
-1. Entra en https://console.firebase.google.com/ y crea un proyecto.
-2. En Authentication → Sign-in method, activa **Correo electrónico/contraseña**.
-3. En Firestore Database, crea la base de datos.
-4. En Configuración del proyecto → General → Tus aplicaciones, registra una aplicación web y copia la configuración.
-5. Sustituye los valores `PEGA_AQUI_TU_...` de `js/firebase.js` por los valores reales.
-6. En Firestore → Rules, copia el contenido de `firestore.rules` y publica las reglas.
-7. Para probar en local, abre la carpeta con VS Code y ejecuta `registro.html` usando la extensión Live Server. No abras los archivos directamente con `file://`.
+
+El proyecto está conectado a Firebase Authentication y Cloud Firestore.
+
+- Authentication: inicio de sesión mediante correo electrónico y contraseña.
+- Firestore: almacenamiento de perfiles de usuario y registro de accesos.
+- Las reglas de seguridad están configuradas en `firestore.rules`.
+- La configuración de Firebase se encuentra en `js/firebase.js`.
 
 ## Colecciones
 - `usuarios`: documento cuyo ID es el UID de Firebase Authentication. Guarda los datos de perfil, nunca la contraseña.
