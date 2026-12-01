@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inicia sesión en MurciaGram."><title>Iniciar sesión | MurciaGram</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="registro.html"><span class="brand-mark">M</span><span>Murcia<span class="brand-accent">Gram</span></span></a><a class="top-link" href="registro.html">¿No tienes cuenta? <strong>Regístrate</strong></a></header>
+  <main class="auth-layout login-layout">
+    <section class="visual-panel"><div class="visual-content"><span class="eyebrow">QUÉ BUENO VERTE DE NUEVO</span><h1>Tu próximo<br>descubrimiento<br>te espera.</h1><p>Entra en tu espacio y continúa explorando los rincones de Murcia.</p><div class="visual-tags"><span>📍 Lugares</span><span>✨ Ideas</span><span>💚 Comunidad</span></div></div><div class="visual-note">Vuelve a descubrir lo nuestro.</div></section>
+    <section class="form-panel"><div class="form-wrap login-wrap"><div class="form-heading"><span class="eyebrow">BIENVENIDO DE NUEVO</span><h2>Inicia sesión</h2><p>Introduce tus datos para continuar.</p></div>
+      <form id="loginForm" novalidate><div class="field"><label for="email">Correo electrónico</label><input id="email" type="email" autocomplete="email" placeholder="nombre@ejemplo.com" required></div><div class="field"><label for="password">Contraseña</label><div class="password-wrap"><input id="password" type="password" autocomplete="current-password" placeholder="Tu contraseña" required><button class="toggle-password" type="button" data-target="password" aria-label="Mostrar contraseña">Mostrar</button></div></div><div id="mensaje" class="message" role="status" aria-live="polite"></div><button class="primary-button" type="submit">Iniciar sesión <span>→</span></button></form>
+      <p class="bottom-note">¿Todavía no tienes cuenta? <a href="registro.html">Crear una cuenta</a></p></div></section>
+  </main><footer class="site-footer">© MurciaGram · Descubre la Región de Murcia</footer><script type="module" src="js/login.js"></script>
+</body></html>
